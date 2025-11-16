@@ -9,11 +9,11 @@ const Sprinkles = () => {
     "bg-sky",
   ];
 
-  const sprinkles = Array.from({ length: 20 }, (_, i) => ({
+  const sprinkles = Array.from({ length: 25 }, (_, i) => ({
     id: i,
     color: colors[Math.floor(Math.random() * colors.length)],
     left: `${Math.random() * 100}%`,
-    delay: Math.random() * 5,
+    delay: Math.random() * 10,
     duration: 8 + Math.random() * 4,
   }));
 
@@ -23,11 +23,11 @@ const Sprinkles = () => {
         <motion.div
           key={sprinkle.id}
           className={`absolute w-2 h-4 rounded-full ${sprinkle.color} opacity-60`}
-          style={{ left: sprinkle.left, top: "-20px" }}
+          style={{ left: sprinkle.left, top: "-50px" }}
           animate={{
             y: ["0vh", "110vh"],
             rotate: [0, 360],
-            opacity: [0, 0.6, 0.6, 0],
+            opacity: [10, 10, 10, 10],
           }}
           transition={{
             duration: sprinkle.duration,

@@ -13,7 +13,7 @@ const FloatingDonut = () => {
           repeat: Infinity,
           ease: "easeInOut",
         }}
-        className="fixed top-20 right-10 text-8xl opacity-20 pointer-events-none hidden lg:block z-50"
+        className="fixed top-20 right-10 text-8xl opacity-45 pointer-events-none hidden lg:block z-50"
       >
         🍩
       </motion.div>
@@ -29,7 +29,7 @@ const FloatingDonut = () => {
           ease: "easeInOut",
           delay: 1,
         }}
-        className="fixed bottom-40 left-10 text-6xl opacity-15 pointer-events-none hidden lg:block z-50"
+        className="fixed bottom-40 left-10 text-6xl opacity-45 pointer-events-none hidden lg:block z-50"
       >
         🧁
       </motion.div>
@@ -45,7 +45,7 @@ const FloatingDonut = () => {
           ease: "easeInOut",
           delay: 2,
         }}
-        className="fixed top-1/2 right-20 text-5xl opacity-10 pointer-events-none hidden lg:block z-50"
+        className="fixed top-1/2 right-20 text-5xl opacity-45 pointer-events-none hidden lg:block z-50"
       >
         ✨
       </motion.div>

@@ -23,23 +23,23 @@ const Navigation = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5 }}
-      className="fixed top-0 left-0 right-0 z-50 bg-card/95 backdrop-blur-sm shadow-lg border-b-2 border-primary/10"
+      className="fixed top-0 left-0 right-0 z-50 bg-card/80 backdrop-blur-sm shadow-lg border-b-2 border-primary/10"
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <Link to="/" className="flex items-center gap-2 group">
             <motion.span
               animate={{ rotate: [0, 360] }}
-              transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
-              className="text-3xl"
+              transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+              className="text-5xl"
             >
               🍩
             </motion.span>
             <motion.span
-              className="text-2xl font-bold bg-gradient-to-r from-primary via-accent to-secondary bg-clip-text text-transparent"
+              className="text-2xl font-bold bg-gradient-to-r from-primary via-accent to-secondary bg-clip-text text-transparent/30"
               whileHover={{ scale: 1.05 }}
             >
-              Donuts Artesanais
+              BiziDonuts
             </motion.span>
           </Link>
 
@@ -53,7 +53,7 @@ const Navigation = () => {
               >
                 <motion.span
                   className={`font-medium transition-all ${
-                    isActive(link.to) ? "text-primary" : "text-foreground"
+                    isActive(link.to) ? "text-foreground" : "text-foreground"
                   }`}
                   whileHover={{ scale: 1.1, y: -2 }}
                 >
